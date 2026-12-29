@@ -1,6 +1,6 @@
 # Entelect University Cup
 
-My Python solutions for the Entelect University Cup race strategy challenge. Each level gives a JSON description of a car, track, tyres and weather, and the solution writes a race plan: target speeds, braking points and pit stops.
+Our Python solutions for the Entelect University Cup race strategy challenge. Each level gives a JSON description of a car, track, tyres and weather, and the solution writes a race plan: target speeds, braking points and pit stops.
 
 ## Levels
 
@@ -31,9 +31,4 @@ Each level folder contains:
 - **Braking distance:** `(v_max² - v_corner²) / (2 * braking_rate)`
 - **Straights:** target the car's maximum speed
 - **Weather (levels 3 and 4):** re-pick tyres and recalculate speeds when conditions change
-
-## Possible improvements
-
-- Levels 2 and 3 use more fuel than the soft cap, so lower target speeds are worth testing.
-- Level 2 calculates a fuel-saving speed but does not use it in the submission.
-- Shared physics code could move into one module.
+- 
